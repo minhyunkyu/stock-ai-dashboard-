@@ -208,8 +208,8 @@ colA, colB, colC, colD = st.columns([1, 2, 1, 1])
 with colA:
     market = st.selectbox("시장", ["미국", "한국"])
     if market == "한국" and fdr is None:
-    st.error("한국(KRX) 기능은 현재 비활성입니다.")
-    st.stop()
+        st.error("한국(KRX) 기능은 현재 비활성입니다.")
+        st.stop()
 with colB:
     if market == "한국":
         listing = get_krx_listing()
@@ -309,3 +309,4 @@ for t in tickers:
 
 
 st.caption("주의: 본 앱은 교육/연구용 분석 도구이며 투자 조언이 아닙니다.")
+
